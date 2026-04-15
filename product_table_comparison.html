@@ -261,7 +261,7 @@
 
   <!-- Header -->
   <header>
-    <p class="eyebrow">Activity 1 — DOM Manipulation</p>
+    <p class="eyebrow">Activity 2 — DOM Manipulation</p>
     <h1>Product Table <span>Comparison</span></h1>
     <p class="subtitle">Load data via <strong>innerHTML</strong> or <strong>Direct DOM Methods</strong></p>
   </header>
@@ -321,8 +321,8 @@
         </div>
       </div>
       <div class="form-btns">
-        <button class="btn btn-yellow btn-sm" onclick="addInnerHTML()">⚡ Add via innerHTML</button>
-        <button class="btn btn-orange btn-sm" onclick="addDOM()">🔧 Add via DOM</button>
+        <button class="btn btn-yellow btn-sm" onclick="addInnerHTML()"> Add via innerHTML</button>
+        <button class="btn btn-orange btn-sm" onclick="addDOM()"> Add via DOM</button>
       </div>
     </div>
   </div>
@@ -333,8 +333,8 @@
     <div class="perf-controls">
       <label>Rows:</label>
       <input type="number" id="perf-n" value="100" min="10" max="5000"/>
-      <button class="btn btn-yellow btn-sm" onclick="runInnerHTMLPerf()">⚡ innerHTML</button>
-      <button class="btn btn-orange btn-sm" onclick="runDOMPerf()">🔧 DOM Methods</button>
+      <button class="btn btn-yellow btn-sm" onclick="runInnerHTMLPerf()"> innerHTML</button>
+      <button class="btn btn-orange btn-sm" onclick="runDOMPerf()"> DOM Methods</button>
       <button class="btn btn-ghost  btn-sm" onclick="runBoth()">▶ Run Both</button>
       <button class="btn btn-ghost  btn-sm" onclick="clearPerf()">✕ Clear</button>
     </div>
@@ -577,7 +577,7 @@ function runBoth(){
   const diff=Math.abs(parseFloat(msH)-parseFloat(msD)).toFixed(3);
   const v=document.getElementById('verdict');
   v.style.display='block';
-  v.innerHTML=`⚡ <strong>${faster}</strong> was faster by <strong>${diff} ms</strong> for ${n} rows. (innerHTML: ${msH} ms | DOM: ${msD} ms)`;
+  v.innerHTML=` <strong>${faster}</strong> was faster by <strong>${diff} ms</strong> for ${n} rows. (innerHTML: ${msH} ms | DOM: ${msD} ms)`;
   updateFooter(`Both tests complete — see verdict above. Check DevTools console for console.time() logs.`);
   console.log(`[Compare] innerHTML=${msH}ms | DOM=${msD}ms | Faster: ${faster}`);
 }
